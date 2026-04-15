@@ -78,7 +78,7 @@ Analyzed platform data to drive product decisions for an OOH advertising marketp
 - Identified UX friction points through behavioral observation during user testing sessions
 - Translated data insights into actionable product improvements
 
-**Tools used:**Excel, PowerBi, Tableau, Python, Claude, Chat gpt, SQL
+**Tools used:**JIRA, Trello, Google Workspace
 
 
 ### 4. Microsoft PL-300 Exam Attempt (Power BI)
